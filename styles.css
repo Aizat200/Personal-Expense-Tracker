@@ -1,0 +1,30 @@
+/* Custom styles for Personal Expense Tracker */
+
+/* You can add additional custom CSS here if needed */
+/* Currently using Tailwind CSS from CDN for styling */
+
+/* Smooth transitions */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Custom scrollbar for recent expenses */
+#recentExpenses::-webkit-scrollbar {
+  width: 6px;
+}
+
+#recentExpenses::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+#recentExpenses::-webkit-scrollbar-thumb {
+  background: #9333ea;
+  border-radius: 10px;
+}
+
+#recentExpenses::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed;
+}
