@@ -107,7 +107,7 @@ function renderReport() {
   const monthly = getMonthlyExpenses(month);
 
   // Update summary cards
-  totalExp.innerText = `$${monthly.reduce((a, b) => a + b.amount, 0).toFixed(2)}`;
+  totalExp.innerText = `RM${monthly.reduce((a, b) => a + b.amount, 0).toFixed(2)}`;
   totalTrans.innerText = monthly.length;
   totalCat.innerText = getCategoryData(month).length;
 
